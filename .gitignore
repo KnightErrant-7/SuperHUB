@@ -1,0 +1,44 @@
+# Keil uVision user/session files
+*.uvgui.*
+*.uvguix.*
+*.uvgui_*
+*.uvguix_*
+*.uvopt
+
+# Keil build outputs
+**/Objects/
+**/Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+*.d
+*.dep
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+
+# Debug/cache files
+*.bak
+*.tmp
+*.log
+*.lock
+
+# Editor local noise
+**/.vscode/*.log
+**/.vscode/*.lock
+
+# Local datasheet extraction and diagnostic images
+/tmp/
+
+# Local Keil and editor settings
+*.uvoptx
+*.scvd
+/project/.vscode/
+/project/DebugConfig/
+/project/RTE/
